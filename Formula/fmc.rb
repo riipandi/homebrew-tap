@@ -1,8 +1,8 @@
 class Fmc < Formula
   desc "Read-only terminal file browser with Markdown, code, image, and git diff views"
   homepage "https://github.com/riipandi/fmc"
-  url "https://github.com/riipandi/fmc/releases/download/v0.1.0/fmc-0.1.0-aarch64-apple-darwin.tar.gz"
-  sha256 "e7ba8d87171694d0325c43566e38a552f2aa64a3ae90db101e7df30013aab701"
+  url "https://github.com/riipandi/fmc/releases/download/v0.1.1/fmc-0.1.1-aarch64-apple-darwin.tar.gz"
+  sha256 "b7f49d61491ba5da1c7aa4093fbbb9d94bb48237f5de810f84442fee1d33542c"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
