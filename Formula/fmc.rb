@@ -1,8 +1,8 @@
 class Fmc < Formula
   desc "Terminal file manager with Markdown, code, image, and git diff views"
   homepage "https://github.com/riipandi/fmc"
-  url "https://github.com/riipandi/fmc/releases/download/v0.6.0/fmc-0.6.0-aarch64-apple-darwin.tar.gz"
-  sha256 "8cdc498b6ce1d5b586bf65ea55e09f4084a13e05e27bdba76c583701fdbcf282"
+  url "https://github.com/riipandi/fmc/releases/download/v0.7.0/fmc-0.7.0-aarch64-apple-darwin.tar.gz"
+  sha256 "1b44ac769db69f8e7dec88d2f2347c77015a0fbb8b5cafceafd5e1fc0b690463"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
