@@ -1,19 +1,38 @@
+# The formula template for riipandi/homebrew-tap (Formula/fmc.rb). The release workflow fills the placeholders with the
+# version and the four archives' SHA-256 sums; the filled formula is attached to the release.
 class Fmc < Formula
-  desc "Terminal file manager with Markdown, code, image, and git diff views"
+  desc "A terminal file browser with Markdown, code, image, and git diff views"
   homepage "https://github.com/riipandi/fmc"
-  url "https://github.com/riipandi/fmc/releases/download/v0.11.0/fmc-0.11.0-aarch64-apple-darwin.tar.gz"
-  sha256 "db2bc3a1dd7daa2c4ef26aeeefe2a1acfc01055151821f55f34ffd4da8b16030"
+  version "0.12.0"
   license any_of: ["MIT", "Apache-2.0"]
 
-  depends_on arch: :arm64
-  depends_on :macos
+  on_macos do
+    on_arm do
+      url "https://github.com/riipandi/fmc/releases/download/v0.12.0/fmc-0.12.0-aarch64-apple-darwin.tar.gz"
+      sha256 "7568bd7409d33d4638340e38d765960829adcc94b246c7f31500aa4e7f782fc3"
+    end
+    on_intel do
+      url "https://github.com/riipandi/fmc/releases/download/v0.12.0/fmc-0.12.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9e0ac58b2a440ce2d5f6c2ebb9ee2525d8487bacd9cd6ee4b6fc978b327e18b6"
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "https://github.com/riipandi/fmc/releases/download/v0.12.0/fmc-0.12.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "cfa576b18937239794ebb53782e6abebd2907ad3fdf5c04b8fa5b1fceece1741"
+    end
+    on_intel do
+      url "https://github.com/riipandi/fmc/releases/download/v0.12.0/fmc-0.12.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ecf58300d896b566e642a8fa67dafca13eaeac1aae3b85ad52c5aeb0cbb31d13"
+    end
+  end
 
   def install
     bin.install "fmc"
-    doc.install "README.md", "CHANGELOG.md", "THIRD_PARTY_LICENSES.html"
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/fmc --version")
+    assert_match "fmc #{version}", shell_output("#{bin}/fmc --version")
   end
 end
