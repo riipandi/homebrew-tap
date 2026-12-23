@@ -7,23 +7,23 @@ class Kiseri < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/riipandi/kiseri/releases/download/v0.7.0/kiseri-0.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "665e6816afdf20030b9c206221a83f684bf1d585d38b4cd378b602b398261bad"
+      url "https://github.com/riipandi/kiseri/releases/download/v0.8.0/kiseri-0.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "6e15e0fa4610af769491c5a8fe3310eccb990d72adf8651dbe6fd490886f9baf"
     end
     on_intel do
-      url "https://github.com/riipandi/kiseri/releases/download/v0.7.0/kiseri-0.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "4251225e068295ae91456cb82e70fef5f4e10fe314b4cda66786d95a0f974eb7"
+      url "https://github.com/riipandi/kiseri/releases/download/v0.8.0/kiseri-0.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "0f0800c1222311c52d7a175503960fa66109838c23f077e52ae577312605dc1f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/riipandi/kiseri/releases/download/v0.7.0/kiseri-0.7.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e028aca5b1089d1aa02d8bb4ae82065d6c33e5609cac973d730ac859cf86c56f"
+      url "https://github.com/riipandi/kiseri/releases/download/v0.8.0/kiseri-0.8.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "82d6d09162a7492434841ed7f55f64d767bd5921f6d2bc25275eaf84f47b8656"
     end
     on_intel do
-      url "https://github.com/riipandi/kiseri/releases/download/v0.7.0/kiseri-0.7.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bf9db1dccef5084fe458f567b3578c407b2d0dec50931e72a42bdd7cea904631"
+      url "https://github.com/riipandi/kiseri/releases/download/v0.8.0/kiseri-0.8.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e775ccb67e98640bb9494d8bf517ab6783b5e849a09dabe8100ff7b93483875a"
     end
   end
 
