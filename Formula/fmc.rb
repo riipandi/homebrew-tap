@@ -7,23 +7,23 @@ class Fmc < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/riipandi/fmc/releases/download/v0.21.0/fmc-0.21.0-aarch64-apple-darwin.tar.gz"
-      sha256 "12fda2e6cce9a9d6f8a108e1b6d356219a2ec3199483a429a8754e8ff45fbc5a"
+      url "https://github.com/riipandi/fmc/releases/download/v0.21.1/fmc-0.21.1-aarch64-apple-darwin.tar.gz"
+      sha256 "11c628883e7ef30d0001767c4ad47ac64144e90bec62ca1abf3b72b09ffaa907"
     end
     on_intel do
-      url "https://github.com/riipandi/fmc/releases/download/v0.21.0/fmc-0.21.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f780fe4457881d72a8189541ca6cd326fcafb096598b95c9c47711c9cbd5d358"
+      url "https://github.com/riipandi/fmc/releases/download/v0.21.1/fmc-0.21.1-x86_64-apple-darwin.tar.gz"
+      sha256 "7fbe103db33c6a48c793a458529fb77f2354860bcad70cde0a52e24f56653b4a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/riipandi/fmc/releases/download/v0.21.0/fmc-0.21.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5cdd876a3086834b3bb67904d67a0f3a1e1265b078063d627ed590a956159c28"
+      url "https://github.com/riipandi/fmc/releases/download/v0.21.1/fmc-0.21.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6f7943c1d4f7a17b61ff412eaaf4d29604fbceb5c6839c1e439be1fa51f8ad22"
     end
     on_intel do
-      url "https://github.com/riipandi/fmc/releases/download/v0.21.0/fmc-0.21.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a707d3de0e8c6c154935b7985a62d8c42bda2ff435bde7d065cfbf462f783875"
+      url "https://github.com/riipandi/fmc/releases/download/v0.21.1/fmc-0.21.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b649077f17c396178d10030268878c74cbe77d4f3c25e63288bc958dd2b9dfbb"
     end
   end
 
